@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flex Fitness Center | Plainfield, CT | Gym, Competition Training & Salon</title>
+<meta name="description" content="Flex Fitness Center in Plainfield CT. Over 100 machines, competition training, bodybuilding, 55+ programs, supplements and shake bar. Longest running gym in the area, 38 years strong.">
+<style>
+:root{--gold:#f0a500;--black:#111;--steel:#1d1f23;--white:#fafafa}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Arial Black',Arial,sans-serif;background:var(--black);color:var(--white);line-height:1.6}
+p,a,li{font-family:Arial,Helvetica,sans-serif}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 6vw;background:#000;position:sticky;top:0;z-index:10}
+.logo{font-size:1.5rem;letter-spacing:3px}
+.logo span{color:var(--gold)}
+nav a{color:var(--white);text-decoration:none;margin-left:22px;font-size:.9rem;text-transform:uppercase}
+nav a:hover{color:var(--gold)}
+.hours{background:var(--gold);color:#111;text-align:center;padding:10px;font-family:Arial;font-weight:bold;font-size:.88rem}
+.hero{min-height:86vh;display:flex;flex-direction:column;justify-content:center;padding:0 6vw;background:linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.78)),url('https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=1600') center/cover}
+.hero h1{font-size:clamp(2.4rem,6vw,4.6rem);text-transform:uppercase;line-height:1.05}
+.hero h1 span{color:var(--gold)}
+.hero p{margin:20px 0 30px;max-width:560px;color:#ddd;font-size:1.05rem}
+.btn{display:inline-block;background:var(--gold);color:#111;padding:16px 40px;text-decoration:none;font-weight:900;text-transform:uppercase;letter-spacing:2px}
+.btn:hover{background:#fff}
+section{padding:70px 6vw}
+h2{font-size:2rem;text-transform:uppercase;margin-bottom:34px}
+h2 span{color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.card{background:var(--steel);padding:28px;border-bottom:4px solid var(--gold)}
+.card h3{text-transform:uppercase;font-size:1rem;margin-bottom:10px;letter-spacing:1px}
+.card p{color:#bbb;font-size:.94rem}
+.stats{display:flex;flex-wrap:wrap;gap:40px;justify-content:center;background:var(--steel);padding:50px 6vw;text-align:center}
+.stat b{display:block;font-size:2.6rem;color:var(--gold)}
+.stat{font-family:Arial;color:#ccc}
+footer{background:#000;padding:40px 6vw;display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between;color:#999;font-size:.9rem}
+footer strong{color:#fff}
+</style>
+</head>
+<body>
+<nav><div class="logo">FLEX<span>FITNESS</span></div>
+<div><a href="#programs">Programs</a><a href="#salon">Salon</a><a href="#visit">Visit</a></div></nav>
+<div class="hours">Mon-Fri 5AM-9PM &bull; Sat 7AM-4PM &bull; Sun 7AM-1PM &bull; Day Pass $10</div>
+<header class="hero">
+<h1>Change your body.<br><span>Change your life.</span></h1>
+<p>The longest running gym in the area, 38 years strong. A small town gym with a big city heart, home to hundreds of competitors and major body transformations. Say hi to Benny the Bulldog while you're here.</p>
+<a class="btn" href="#visit">Free First Visit</a>
+</header>
+<div class="stats">
+<div class="stat"><b>100+</b>Machines</div>
+<div class="stat"><b>38</b>Years Running</div>
+<div class="stat"><b>100s</b>Of Competitors Trained</div>
+<div class="stat"><b>$10</b>Day Pass</div>
+</div>
+<section id="programs">
+<h2>Everything <span>Under One Roof</span></h2>
+<div class="grid">
+<div class="card"><h3>Competition Training</h3><p>Home of the area's best bodies. Check the Wall of Fame: hundreds of fitness pros started here.</p></div>
+<div class="card"><h3>Bodybuilding &amp; Fitness</h3><p>Over 100 machines plus unique equipment you won't find anywhere else nearby.</p></div>
+<div class="card"><h3>55+ Programs</h3><p>Workout programs built for staying strong and mobile at every age.</p></div>
+<div class="card"><h3>Shake Bar &amp; Meals</h3><p>Supplements, custom shakes, and grab-and-go post-workout meals to make life easier.</p></div>
+</div>
+</section>
+<section id="salon">
+<h2>Salon <span>&amp; Spa</span></h2>
+<p style="font-family:Arial;color:#bbb;max-width:600px">Look good, feel good, be happy. Flex is more than a gym: our on-site salon and spa keep you polished after you put in the work.</p>
+</section>
+<section id="visit">
+<h2>Visit <span>Flex</span></h2>
+<div class="grid">
+<div class="card"><h3>Location</h3><p>32 Railroad Ave, Plainfield, CT</p></div>
+<div class="card"><h3>Call</h3><p>860-564-5556</p></div>
+<div class="card"><h3>Join Online</h3><p>Memberships and $10 day passes available online, 24/7 access options for members.</p></div>
+</div>
+</section>
+<footer>
+<div><strong>Flex Fitness Center &amp; Salon</strong><br>32 Railroad Ave, Plainfield, CT</div>
+<div>860-564-5556</div>
+<div>Concept design preview</div>
+</footer>
+</body>
+</html>
